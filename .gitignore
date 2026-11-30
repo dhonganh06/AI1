@@ -1,0 +1,21 @@
+# Compiled Java files
+*.class
+
+# Build output
+/bin/
+/out/
+/target/
+/lib/
+/javafx-sdk-25.0.5/
+
+# Logs
+*.log
+
+# IDE metadata
+/.idea/
+/.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
